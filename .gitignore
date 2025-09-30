@@ -1,0 +1,47 @@
+*.so
+*.log
+*.sqlite3
+*.db
+*.egg-info/
+.env
+env/
+ENV/
+CLAUDE.md
+CLAUDE.local.md
+
+# VSCode settings (optional)
+.vscode/
+
+# Rollup cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# === OS-specific ===
+.DS_Store
+Thumbs.db
+
+# === Misc ===
+*.bak
+*.swp
+*.swo
+.idea/
+*.tmp
+*.temp
+
+# === Security & Secrets ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+config/secrets.yml
+
+# === Temporary files ===
+tmp/
+temp/
+*.log
+build/
+.cache/
